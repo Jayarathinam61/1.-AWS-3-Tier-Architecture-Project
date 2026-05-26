@@ -1,0 +1,145 @@
+# AWS 3-Tier Architecture Project
+
+## Project Overview
+
+This project demonstrates the deployment of a scalable and highly available 3-tier web application architecture on AWS using core cloud infrastructure services.
+
+The architecture consists of:
+
+- Web Tier
+- Application Tier
+- Database Tier
+
+The project focuses on scalability, security, load balancing, and high availability using AWS services.
+
+---
+
+# Architecture Diagram
+
+(Add architecture diagram image here)
+
+---
+
+# AWS Services Used
+
+- Amazon EC2
+- Elastic Load Balancer (ELB)
+- Auto Scaling Group
+- Amazon RDS
+- VPC
+- Public & Private Subnets
+- Internet Gateway
+- NAT Gateway
+- Security Groups
+- Route 53
+- IAM
+- CloudWatch
+
+---
+
+# Features
+
+- Highly Available Architecture
+- Load Balanced Web Servers
+- Auto Scaling Configuration
+- Secure Database Layer
+- Public and Private Subnet Isolation
+- Infrastructure as Code Ready
+- Multi-AZ Deployment
+
+---
+
+# Project Architecture
+
+## Web Tier
+- Hosted on EC2 Instances
+- Receives internet traffic
+- Connected to Load Balancer
+
+## Application Tier
+- Handles application processing
+- Private subnet deployment
+
+## Database Tier
+- Amazon RDS MySQL
+- Private subnet
+- Secure database communication
+
+---
+
+# Folder Structure
+
+```bash
+aws-3tier-architecture-project/
+│
+├── terraform/
+├── app/
+├── screenshots/
+├── README.md
+└── deployment-steps.md
+```
+
+---
+
+# Deployment Steps
+
+1. Create VPC
+2. Configure Public and Private Subnets
+3. Create Internet Gateway
+4. Configure Route Tables
+5. Launch EC2 Instances
+6. Configure Load Balancer
+7. Create Auto Scaling Group
+8. Launch Amazon RDS
+9. Configure Security Groups
+10. Test Application
+
+---
+
+# Security Implementation
+
+- Database deployed in private subnet
+- Security Groups configured with least privilege
+- Restricted inbound traffic
+- IAM roles for secure access
+
+---
+
+# High Availability
+
+- Multi-AZ architecture
+- Load balancing across EC2 instances
+- Auto Scaling enabled
+
+---
+
+# Screenshots
+
+(Add screenshots inside screenshots folder)
+
+Examples:
+- EC2 Instances
+- VPC Setup
+- Load Balancer
+- Auto Scaling Group
+- RDS Database
+
+---
+
+# Learning Outcomes
+
+Through this project, I gained hands-on experience in:
+
+- AWS Networking
+- Cloud Security
+- High Availability Design
+- Load Balancing
+- Auto Scaling
+- Infrastructure Planning
+- AWS Architecture Best Practices
+
+---
+
+# Author
+
+Jayarathinam V
